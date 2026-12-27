@@ -67,9 +67,7 @@ python scripts/verify_pv.py "./my-pv/星之歌 · 文字PV.html" --cues 22
 
 `SKILL.md` frontmatter 包含：`name`、`description`、`license`、`compatibility`、`metadata`、`agent_created`，符合 Agent Skills 规范与 WorkBuddy Skill 格式要求。
 
-## 许可与归属
+## 许可与版权
 
-- 本 Skill 的文档、脚本与 starter 资产采用 **[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE)**。
-- 基于用户与 **GPT-6.3-Astra** 制作《覆盆子》（ラズベリー / カササギ feat. 重音テト）文字 PV 的完整会话复盘整理；署名与第三方声明见 `NOTICE`。
-- **第三方歌词不在本许可范围内**：`assets/case-raspberry/cues.js` 与 `references/02` 的公开版仅保留时间、场景、字效、分行与强调位置骨架，原文歌词以占位符替代。使用时请填入已获授权的歌词。
-- 示例工程依赖的三款日文字体（Dela Gothic One、Shippori Mincho B1、Klee One）由构建脚本在运行时下载，各自遵循 SIL Open Font License 1.1，许可文本随成品 HTML 内嵌。
+- 本 Skill 采用 **[CC BY-SA 4.0](LICENSE)**；归属与第三方声明见 `NOTICE`。
+- **第三方歌词不在本许可范围内**：公开版案例 cue 仅保留时序与排版骨架，使用时请填入已获授权的歌词。
