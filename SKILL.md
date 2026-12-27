@@ -2,7 +2,7 @@
 name: html-text-pv
 description: 把一首歌制作成可离线播放的单文件 HTML 文字 PV（二次元 ACG / 动态歌词 / kinetic typography）。当用户提供音频并希望“给这首歌做文字PV”“歌词动画”“HTML 文字 PV”“日系海报式歌词短片”时使用；加载后立即询问模型 SVG 绘画能力并按选项分流（手绘 SVG 或 Agnes 生图），覆盖歌曲考据、音频对齐、cue 总谱、逐字动效、单文件打包与离屏验收。This skill should be used when turning a song into a single-file offline HTML kinetic-typography music video.
 license: CC-BY-SA-4.0
-compatibility: WorkBuddy / Agent Skills; Python 3.10+ (build: fonttools brotli pillow numpy; verify: PySide6)
+compatibility: "WorkBuddy / Agent Skills; Python 3.10+ (build: fonttools, brotli, pillow, numpy; verify: PySide6)"
 metadata:
   version: "1.0.0"
   author: "Shabby-666"
