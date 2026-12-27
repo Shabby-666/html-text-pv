@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this Skill, please cite it as below."
+title: "html-text-pv: Single-file offline HTML kinetic-typography music video Skill"
+authors:
+  - family-names: "Shabby-666"
+    given-names: ""
+version: "1.0.0"
+date-released: 2026-12-27
+license: CC-BY-SA-4.0
+license-url: "https://creativecommons.org/licenses/by-sa/4.0/"
+repository-code: "https://github.com/Shabby-666/html-text-pv"
+type: software
+keywords:
+  - Agent Skills
+  - HTML
+  - kinetic typography
+  - music PV
+  - SVG
+  - Agnes

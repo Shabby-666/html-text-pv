@@ -1,0 +1,29 @@
+NOTICE
+======
+
+html-text-pv by Shabby-666 is licensed under
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+
+Attribution
+-----------
+Based on the creation session of the "覆盆子 / ラズベリー" text PV
+(カササギ feat. 重音テト), produced with GPT-6.3-Astra.
+Repository: https://github.com/Shabby-666/html-text-pv
+
+Third-party material not covered by CC BY-SA 4.0
+------------------------------------------------
+- Song "ラズベリー" (覆盆子): music & lyrics by カササギ, vocal by 重音テト.
+  All rights belong to their respective owners. Lyrics are NOT included in
+  this public repository; the case cue sheet keeps timing/scene/mode structure
+  only, with text fields replaced by placeholders.
+- Fonts downloaded at build time (Dela Gothic One, Shippori Mincho B1,
+  Klee One) are licensed under the SIL Open Font License 1.1. Full OFL texts
+  are embedded into generated HTML files by scripts/build_pv.py.
+- Generated PV outputs remain subject to the rights of their underlying songs
+  and artwork. This license covers the Skill instructions, scripts, and
+  original starter assets only.
+
+ShareAlike notice
+-----------------
+Adaptations of this Skill must be distributed under CC BY-SA 4.0 with
+appropriate attribution and indication of changes.

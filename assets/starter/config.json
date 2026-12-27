@@ -1,0 +1,13 @@
+{
+  "titleJa": "ほしのうた",
+  "titleZh": "星之歌",
+  "titleEn": "Hoshi no Uta",
+  "music": "Demo Music",
+  "vocal": "Demo Vocal",
+  "musicRoman": "Demo Music",
+  "vocalRoman": "Demo Vocal",
+  "bpm": 108,
+  "duration": 45.5,
+  "audio": "audio.mp3",
+  "output": "星之歌 · 文字PV.html"
+}

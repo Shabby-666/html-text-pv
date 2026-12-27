@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+fonts/*.ttf
+fonts/*.woff2
+.pv-work/
+.pv-export/
+verify/
