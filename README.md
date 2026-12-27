@@ -21,6 +21,13 @@ git clone https://github.com/Shabby-666/html-text-pv.git
 # 复制 html-text-pv/ 到 WorkBuddy 用户技能目录 ~/.workbuddy-ai/skills/ 或项目 .workbuddy/skills/
 ```
 
+也可用 `npx skills` CLI 安装（需 Node.js >= 22.20）：
+
+```bash
+npx skills add Shabby-666/html-text-pv -y -g -a universal
+# 装到 ~/.agents/skills/html-text-pv；WorkBuddy 需再复制到 ~/.workbuddy-ai/skills/
+```
+
 构建与验收依赖（按需安装）：
 
 ```bash
